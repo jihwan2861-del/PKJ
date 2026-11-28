@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #d7e8f5;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  body[data-state="playing"] {
+    cursor: none;
+  }
+
+  body[data-state="playing"] button {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-hud-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-outline {
+  text-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.85),
+    0 0 8px rgba(15, 23, 42, 0.45);
+}
+
+@keyframes dmg-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 6px) scale(0.75);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, -14px) scale(1.18);
+  }
+  55% {
+    opacity: 1;
+    transform: translate(-50%, -30px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -48px) scale(0.92);
+  }
+}
+
+.animate-dmg-pop {
+  animation: dmg-pop 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

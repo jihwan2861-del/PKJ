@@ -1,0 +1,6 @@
+{
+  "name": "WEAPON SHIFT — Prototype A",
+  "description": "Hades-inspired 3D quarter-view action roguelite combat prototype with 3-hit sword combo, dash-canceling, and crisp hit feel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
